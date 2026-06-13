@@ -33,6 +33,7 @@ export type Locales =
 	| 'th'
 	| 'tr'
 	| 'vi'
+ 	| 'rn'
 
 export type Translation = RootTranslation
 
